@@ -1,8 +1,11 @@
 import React from 'react'
+import Amirbek from "./components/Amirbek";
 
 const App = () => {
   return (
-    <div>App</div>
+    <div>
+      <Amirbek />
+    </div>
   )
 }
 
