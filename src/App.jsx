@@ -1,9 +1,13 @@
 import React from 'react'
 import Testimonials from './pages/Testimonials'
+import Hamidulloh from './Hamidulloh'
 
 const App = () => {
   return (
-    <Testimonials/>
+    <div>
+      <Hamidulloh />
+      <Testimonials />
+    </div>
   )
 }
 
