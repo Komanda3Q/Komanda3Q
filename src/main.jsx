@@ -5,19 +5,18 @@ import {
   RouterProvider,
 } from "react-router-dom";
 import './index.css'
-import Testimonials from './pages/Testimonials';
+import App from './App';
 
 
 const router = createBrowserRouter([
   {
     path: "/",
-    element: <Testimonials/>,
+    element: <App/>,
   },
 ]);
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
    <RouterProvider router={router} />
-
   </StrictMode>,
 )

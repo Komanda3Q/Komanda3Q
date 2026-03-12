@@ -4,17 +4,17 @@ const Testimonials = () => {
   return (
     <div className="w-full bg-[#F6EBDD]">
 
-      {/* title */}
+   
       <div className="w-full text-center pt-[60px]">
         <h1 className="text-[32px] text-[#0B3D2E] font-semibold">
           Testimonials
         </h1>
       </div>
 
-      {/* cards */}
+   
       <div className="flex justify-center gap-[80px] mt-[60px] pb-[80px]">
 
-        {/* card 1 */}
+      
         <div className="w-[240px] h-[260px] bg-[#6F8F85] text-white p-[25px]">
           <p className="text-[14px] leading-[20px]">
             I've had my fair share of undiagnosed/under-treated health issues
@@ -29,7 +29,7 @@ const Testimonials = () => {
           </p>
         </div>
 
-        {/* card 2 */}
+       
         <div className="w-[240px] h-[260px] bg-[#6F8F85] text-white p-[25px]">
           <p className="text-[14px] leading-[20px]">
             As a woman of color recovering from the allopathic medical world
@@ -45,7 +45,7 @@ const Testimonials = () => {
           </p>
         </div>
 
-        {/* card 3 */}
+       
         <div className="w-[240px] h-[260px] bg-[#6F8F85] text-white p-[25px]">
           <p className="text-[14px] leading-[20px]">
             I made a Superbloom account to check out the platform and was so
@@ -62,7 +62,7 @@ const Testimonials = () => {
 
       </div>
 
-      {/* bottom section */}
+     
       <div className="w-full bg-[#5A243A] text-white text-center pt-[80px] pb-[80px]">
 
         <p className="text-[18px] leading-[28px] w-[650px] m-auto">
@@ -78,10 +78,10 @@ const Testimonials = () => {
         </button>
 
       </div>
-      {/* footer */}
+  
 <div className="w-full bg-[#E5E5E5] h-[120px] flex items-center justify-between">
 
-  {/* left */}
+
   <div className="w-[300px] pl-[60px]">
     <p className="text-[12px] text-[#00402F]">@superbloom.health</p>
 
@@ -91,12 +91,12 @@ const Testimonials = () => {
     </p>
   </div>
 
-  {/* center */}
+ 
   <div className="text-[22px] text-[#00402F]">
     ∞
   </div>
 
-  {/* right */}
+ 
   <div className="w-[300px] pr-[60px] text-right">
     <p className="text-[10px] text-[#00402F]">
       Terms & Conditions | Privacy Policy
