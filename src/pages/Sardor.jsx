@@ -75,7 +75,7 @@ const Sardor = () => {
           fontSize: '28px', fontFamily: 'Georgia, serif',
           color: '#2c2c2c', lineHeight: '1.5', fontWeight: 'normal'
         }}>
-          "We believe in the power of mind-body solutions for emotional wellbeing. Our personalized, clinically-backed approach is built to empower our members."
+          "We believe in the power of mind-body solutions fo emotional wellbeing. Our personalized, clinically-backed approach is built to empower our members."
         </blockquote>
         <div style={{ marginTop: '40px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '10px' }}>
           <div style={{
