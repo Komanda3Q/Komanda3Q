@@ -5,12 +5,13 @@ import {
   RouterProvider,
 } from "react-router-dom";
 import './index.css'
-import App from './App.jsx'
+import Testimonials from './pages/Testimonials';
+
 
 const router = createBrowserRouter([
   {
     path: "/",
-    element: <App/>,
+    element: <Testimonials/>,
   },
 ]);
 

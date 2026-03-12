@@ -1,8 +1,9 @@
 import React from 'react'
+import Testimonials from './pages/Testimonials'
 
 const App = () => {
   return (
-    <div>App</div>
+    <Testimonials/>
   )
 }
 
