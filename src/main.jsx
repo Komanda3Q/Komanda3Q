@@ -5,7 +5,8 @@ import {
   RouterProvider,
 } from "react-router-dom";
 import './index.css'
-import App from './App.jsx'
+import App from './App';
+
 
 const router = createBrowserRouter([
   {
@@ -17,6 +18,5 @@ const router = createBrowserRouter([
 createRoot(document.getElementById('root')).render(
   <StrictMode>
    <RouterProvider router={router} />
-
   </StrictMode>,
 )
